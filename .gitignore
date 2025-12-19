@@ -10,7 +10,7 @@ __pycache__/
 db.sqlite3
 
 # Sır maǵlıwmatlar
-.env
+
 
 # IDE sazlawları (VS Code, PyCharm)
 .idea/
